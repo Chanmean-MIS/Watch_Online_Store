@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en"
+	xmlns="http://www.w3.org/1999/xhtml"
+    xmlns:th="http://www.thymeleaf.org"
+    xmlns:sec="http://www.thymeleaf.org">
+
+<head th:replace= "~{base::head}"> </head>
+
+<body>
+    <!-- Navbar Start -->
+    <div th:replace="~{base::navbar(service='active')}"></div>
+    <!-- Navbar End -->
+
+
+    <!-- Page Header Start -->
+    <div th:replace = "~{base::header(text= 'Service')}"></div>
+    <!-- Page Header End -->
+
+
+    <!-- Service Start -->
+    <div class="container-fluid pt-5">
+        <div class="container">
+            <div class="section-title">
+                <h4 class="text-primary text-uppercase" style="letter-spacing: 5px;">Our Services</h4>
+                <h1 class="display-4">Four Essential Services for Selling Watches</h1>
+            </div>
+            <div class="row">
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-1.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class=""></i>Authentication</h4>
+                            <p class="m-0">Experts (certified watchmakers/horologists) inspect the watch to verify its authenticity, condition, and functionality. This service provides a formal appraisal or fair market value quote, which builds critical trust with potential buyers.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-2.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class=""></i>Secure Escrow</h4>
+                            <p class="m-0">A trusted third-party (escrow service) holds the buyer's full payment until the watch is delivered and confirmed to be as described. Once the transaction is finalized, the funds are quickly released to the seller.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-3.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class=""></i>Shipping</h4>
+                            <p class="m-0">The selling platform provides pre-paid, fully insured shipping labels and handling instructions to securely transport the watch from the seller to the authenticator/buyer. This covers loss or damage during transit.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 mb-5">
+                    <div class="row align-items-center">
+                        <div class="col-sm-5">
+                            <img class="img-fluid mb-3 mb-sm-0" src="img/service-4.jpg" alt="">
+                        </div>
+                        <div class="col-sm-7">
+                            <h4><i class=""></i>Part-Exchange</h4>
+                            <p class="m-0">Instead of a simple cash sale, the seller is offered flexible options like trading their watch for credit towards another purchase (Trade-in/Part-Exchange) or allowing the dealer/platform to sell the watch on their behalf for a higher potential return (Consignment).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Service End -->
+
+
+    <!-- Footer Start -->
+    <div th:replace="~{base::footer}"></div>
+    <!-- Footer End -->
+
+
+    <!-- Back to Top -->
+    <div th:replace = "~{base::script}"></div>
+</body>
+
+</html>
